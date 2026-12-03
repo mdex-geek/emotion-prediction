@@ -1,0 +1,15 @@
+[project]
+name = "emotionsentimal"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.11,<3.15"
+dependencies = [
+    "datasets>=5.2.0",
+    "jupyterlab>=4.6.6",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "pandas-stubs~=3.1.2",
+    "scikit-learn>=1.9.1",
+    "seaborn>=0.13.2",
+    "tensorflow>=2.22.0",
+]
