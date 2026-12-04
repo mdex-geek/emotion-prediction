@@ -5,6 +5,8 @@ description = "Add your description here"
 requires-python = ">=3.11,<3.15"
 dependencies = [
     "datasets>=5.2.0",
+    "ipywidgets>=8.1.9",
+    "jupyter>=1.1.1",
     "jupyterlab>=4.6.6",
     "matplotlib>=3.11.2",
     "pandas>=3.1.2",
@@ -12,4 +14,5 @@ dependencies = [
     "scikit-learn>=1.9.1",
     "seaborn>=0.13.2",
     "tensorflow>=2.22.0",
+    "tqdm>=4.70.1",
 ]
